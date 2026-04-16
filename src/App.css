@@ -1,0 +1,281 @@
+:root {
+  --bg: #0b1820;
+  --card: #122731;
+  --text: #d8f6df;
+  --text-muted: #8fc3a3;
+  --accent: #4cd585;
+  --accent-dark: #33a66a;
+  --border: #214755;
+  --shadow: 0 12px 28px rgba(0, 0, 0, 0.35);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.site-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 20px;
+  background: #102231;
+  border-bottom: 1px solid var(--border);
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.brand .logo {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: var(--accent);
+  color: #fff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+}
+
+.site-header h1,
+.site-header small {
+  margin: 0;
+}
+
+nav {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+nav a {
+  text-decoration: none;
+  color: #b8f4e0;
+  font-weight: 600;
+  padding: 8px 11px;
+  border-radius: 8px;
+  border: 1px solid transparent;
+}
+
+nav a:hover {
+  background: rgba(76, 213, 133, 0.2);
+}
+
+nav a.active {
+  background: var(--accent);
+  color: #051708;
+}
+
+main {
+  flex: 1;
+  padding: 20px;
+}
+
+.site-footer {
+  background: #102231;
+  border-top: 1px solid var(--border);
+  display: flex;
+  justify-content: space-between;
+  padding: 14px 20px;
+  color: #c7e9d7;
+  font-size: 14px;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.hero-banner,
+.section-default,
+.carousel,
+.cards,
+.donation-form,
+.map-placeholder {
+  background: #14313f;
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow);
+  border-radius: 12px;
+  padding: 18px;
+  margin-bottom: 18px;
+}
+
+.hero-banner h2,
+.section-default h2,
+.carousel h2,
+.donation-form h2 {
+  margin-top: 0;
+}
+
+.hero-banner {
+  background-image: linear-gradient(130deg, #11304a, #163f54);
+  text-align: center;
+  color: #c7ebd5;
+}
+
+.carousel-placeholder {
+  min-height: 180px;
+  border: 2px dashed #aac9b5;
+  border-radius: 12px;
+  display: grid;
+  place-items: center;
+  color: #467a58;
+  font-size: 18px;
+}
+
+.cards {
+  display: grid;
+  gap: 14px;
+}
+
+.card,
+.extinct-card,
+.shop-card {
+  display: grid;
+  grid-template-columns: 62px 1fr;
+  gap: 14px;
+  align-items: center;
+  padding: 14px;
+  border-radius: 10px;
+  border: 1px solid #1f3e48;
+  background: #1f3f4a;
+  color: #d8f6df;
+}
+
+.card-image,
+.extinct-image,
+.shop-image {
+  width: 60px;
+  height: 60px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #1e5d45, #2d8e66);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+}
+
+.extinct-card {
+  grid-template-columns: 70px 1fr;
+}
+
+.shop-card button,
+.extinct-card button {
+  border: none;
+  background: var(--accent);
+  color: #fff;
+  padding: 7px 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 8px;
+}
+
+.reason-list {
+  padding-left: 20px;
+  margin: 0;
+}
+
+.chart {
+  overflow: auto;
+  max-width: 100%;
+}
+
+.map-placeholder {
+  min-height: 180px;
+  background: linear-gradient(135deg, #0e2d3b, #1d4860);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #b0e7bc;
+}
+
+.donation-form form {
+  display: grid;
+  gap: 12px;
+}
+
+.grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.donation-form label {
+  font-size: 14px;
+  font-weight: 600;
+  display: flex;
+  flex-direction: column;
+  color: var(--text-muted);
+}
+
+.donation-form input {
+  margin-top: 6px;
+  border: 1px solid #2f5763;
+  border-radius: 8px;
+  padding: 8px;
+  font-size: 14px;
+  background: #0b1f29;
+  color: #cbead3;
+}
+
+.donation-form button {
+  font-weight: 700;
+  background: var(--accent);
+  color: #051708;
+  border: none;
+  border-radius: 8px;
+  padding: 10px;
+  cursor: pointer;
+}
+.status {
+  margin-top: 10px;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+.status.success {
+  background: #1a4f33;
+  color: #b7f4ce;
+}
+
+.status.error {
+  background: #5a2323;
+  color: #f0baba;
+}
+
+.cart-total {
+  margin-top: 8px;
+  font-weight: 700;
+}
+
+@media (max-width: 900px) {
+  .grid-2,
+  .cards {
+    grid-template-columns: 1fr;
+  }
+
+  nav {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .app {
+    min-height: auto;
+  }
+}
+
